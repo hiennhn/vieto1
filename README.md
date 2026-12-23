@@ -1,4 +1,4 @@
-# Vieto1
+<p align="center"><img src="assets/vieto1.png" alt="Vieto1" width="580"></p>
 
 **Skill sáng tác và biên tập truyện tiếng Việt cho Codex và ChatGPT**
 
@@ -12,7 +12,7 @@ Trong thư mục gốc của dự án, chạy hai lệnh sau với Git và Bash.
 
 ```bash
 mkdir -p .agents/skills
-git clone --branch v1.17.0 --depth 1 https://github.com/hiennhn/vieto1.git .agents/skills/vieto1
+git clone --branch main --depth 1 https://github.com/hiennhn/vieto1.git .agents/skills/vieto1
 ```
 
 Nếu đã có thư mục `.agents/skills/vieto1`, hãy kiểm tra phiên bản hiện tại trước khi cài. Mở phiên Codex mới trong dự án và gọi `$vieto1`.

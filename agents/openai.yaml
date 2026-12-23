@@ -1,10 +1,10 @@
 interface:
-  display_name: vieto1
+  display_name: Vieto1
   short_description: Viết truyện với lời thoại tự nhiên và sắc thái rõ
   default_prompt: Sử dụng $vieto1 để viết tiếp chương truyện bằng tiếng Việt, giữ
     đúng canon, xưng hô và sắc thái riêng của từng nhân vật.
   icon_small: assets/icon.svg
-  icon_large: assets/icon.svg
+  icon_large: assets/icon.png
 policy:
   products:
   - chatgpt
