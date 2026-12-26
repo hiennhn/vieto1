@@ -48,6 +48,14 @@ class FormTests(unittest.TestCase):
     def test_ellipsis(self):self.assertEqual(sentence_count('Nàng im lặng…'),1)
     def test_status_not_counted(self):
         s='“Chào.”\n\n*Chương 134 — bản thảo chưa xác lập canon. Đã đối chiếu canon hiện hành và truy xuất vieto1 1.15.0; chưa chạy kiểm định tự động check_release.*';self.assertEqual(report(s,0)['words'],1)
+    def test_long_end_chapter_status_not_counted(self):
+        s='“Chào.”\n\n*Hết Chương 148 — Bản thảo chưa xác lập canon. Dữ kiện mới chưa chốt; đã đối chiếu nguồn, đã nạp skill và đạt kiểm định kỹ thuật trên toàn chương.*'
+        r=report(s,0);self.assertEqual(r['words'],1);self.assertEqual(len(sections_from_markdown(s)[0]),1)
+    def test_end_chapter_ordinary_italic_not_discarded(self):
+        s='*Hết chương này, nàng sẽ nghỉ ngơi. Nàng vẫn còn việc phải làm trong ngày mai.*'
+        # Existing END_NOTE recognizes short standalone end notes; long prose remains.
+        s=s.replace('Nàng vẫn còn việc phải làm trong ngày mai.','Nàng vẫn còn rất nhiều việc phải làm trong ngày mai và sẽ quay lại tìm cuốn sách trên bàn khi trời sáng.')
+        self.assertTrue(report(s,0)['words']>1)
     def test_italic_story_not_discarded(self):self.assertEqual(report('*Nàng nhớ nhà.*',0)['words'],3)
     def test_quote_leading_classification(self):self.assertTrue(report('“Nhà cũ” là tên cuốn sách. Cô mở ra.',0)['classification_candidates'])
     def test_depth_soft(self):

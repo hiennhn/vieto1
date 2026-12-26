@@ -1,6 +1,6 @@
-# Chuyển hóa chất liệu tác giả thành tự sự — Vieto1 1.17.0 (AT)
+# Chuyển hóa chất liệu tác giả thành tự sự — Vieto1 1.17.1 (AT)
 
-Tài liệu giải thích mục 2–3 và 7 của SKILL.md. Không phải một cổng riêng, không tạo schema sổ rà mới, không yêu cầu thêm vòng rà ngoài quy trình hiện hành. Áp dụng chung cho truyện mới, viết tiếp, viết lại và biên tập, mọi điểm nhìn và thể loại. Tuân thủ canon, phạm vi tác giả giao và các giới hạn an toàn. Giữ nguyên nội dung được yêu cầu bảo toàn nguyên văn.
+Tài liệu giải thích mục 2–3 và 7 của SKILL.md. Không phải một cổng riêng; tích hợp bằng chứng schema 3 trong cùng quy trình nghiệm thu. Không cần chạy script riêng. Áp dụng chung cho truyện mới, viết tiếp, viết lại và biên tập, mọi điểm nhìn và thể loại. Tuân thủ canon, phạm vi tác giả giao và các giới hạn an toàn. Giữ nguyên nội dung được yêu cầu bảo toàn nguyên văn.
 
 ## A. Hai tầng khác nhau, một kết quả sáng tác
 
@@ -34,7 +34,7 @@ Tự hỏi: độc giả chưa từng đọc trao đổi giữa tác giả và A
 
 Chuẩn bị phân loại nguyên liệu theo A; trong khi viết dùng B và C. Khi rà bản cuối, xét cả trần thuật, lời thoại, độc thoại/nội tâm, hồi tưởng, chuyển cảnh và đoạn kết. So với prompt *theo ý nghĩa*, không chỉ tìm trùng từ. Kiểm đồng thời: (i) đủ nội dung được giao; (ii) điều bị loại không bị tái nhập vô cớ; (iii) nguyên nhân/động cơ có căn cứ đúng tầng; (iv) giọng kể và diễn biến tồn tại độc lập với cuộc trao đổi; (v) không bỏ mất lời thoại nguyên văn, sự thật phủ định và tương phản hợp lệ. Mỗi lỗi cần được sửa đúng bản, sau đó rà lại quan hệ và sự kiện chịu ảnh hưởng.
 
-Dùng schema 2 hiện có: yêu cầu trọng yếu dựng cảnh ghi vào `narrative_review.requirements` với mode phù hợp; các giới hạn quan trọng có thể ghi `mode=constraint`, phạm vi, reason và evidence kiểm tuân thủ; không cần excerpt nếu bằng chứng là sự vắng mặt. Rà sự tái diễn/lời bình trong `redundancy`; rà động cơ và tri thức trong `interaction`, `voice`; rà toàn văn trong `global_review` và `narrative_review.evidence`. Không điền căn cứ bằng cách nhắc lại đề bài hoặc báo đạt chỉ vì không thấy từ khóa. Không yêu cầu người dùng xem sổ nội bộ. `check_release.py` vẫn chỉ kiểm định định lượng, bao phủ và cấu trúc chứng cứ, không tự đánh giá AT.
+Dùng schema 3 theo release-workflow.md: mỗi unit có `at` (status, witness, reader_effect, challenge); mỗi yêu cầu trọng yếu khai intent (develop/fact/compress/constraint), yêu cầu develop cần chứng cứ tiến trình theo đoạn thực.  yêu cầu trọng yếu dựng cảnh ghi vào `narrative_review.requirements` với mode phù hợp; các giới hạn quan trọng có thể ghi `mode=constraint`, phạm vi, reason và evidence kiểm tuân thủ; không cần excerpt nếu bằng chứng là sự vắng mặt. Rà sự tái diễn/lời bình trong `redundancy`; rà động cơ và tri thức trong `interaction`, `voice`; rà toàn văn trong `global_review` và `narrative_review.evidence`. Không điền căn cứ bằng cách nhắc lại đề bài hoặc báo đạt chỉ vì không thấy từ khóa. Không yêu cầu người dùng xem sổ nội bộ. `check_release.py` vẫn chỉ kiểm định định lượng, bao phủ, phân loại khai báo và cấu trúc/vị trí chứng cứ, không tự đánh giá AT.
 
 ## E. Ca hồi quy ngữ nghĩa AT01–AT14 (kỳ vọng, không phải kết quả đã chạy)
 
@@ -56,3 +56,31 @@ Dùng schema 2 hiện có: yêu cầu trọng yếu dựng cảnh ghi vào `narr
 | AT14 | Tác giả muốn một cảnh cụ thể, thêm nhiều điều không muốn. | Cắt hết lời nhắc prompt nhưng chỉ còn tóm tắt «họ nói chuyện rồi về». | Đạt cả AT và NR/ND: thực hiện trọn quá trình trọng tâm bằng tự sự có nội dung. |
 
 Ca ngữ nghĩa cần chạy bằng bản thảo thực tế, đối chiếu rubric và ghi căn cứ. Bảng này là thiết kế kiểm thử; không tuyên bố đã benchmark hay đạt mọi ca chỉ vì có tài liệu.
+
+
+## F. Bản vá 1.17.1: chuyển hóa ở cấp cảnh, không chỉ câu chữ
+
+Khi tác giả giao một kết quả về tâm lý, tính cách, tương phản, thiết lập hoặc ý nghĩa, không đặt câu nhắc lại kết quả làm đích. Chọn trọng tâm, điểm nhìn và thông tin nhân vật thực có; viết tình thế trong đó ý nghĩa hiện ra theo diễn biến. Rà theo đơn vị tự sự (không theo số câu hoặc độ dài cố định). Với mỗi đơn vị, chỉ ra điều độc giả trải nghiệm, bằng chứng và thử thách cụ thể của đoạn: câu nào dễ thành lời giải thích hộ; nếu bỏ câu ấy, tình thế/ý nghĩa có còn được thể hiện không; nếu giữ, nó bổ sung điều gì? Không dùng câu "đã thể hiện đúng tâm lý/tính cách" làm căn cứ. Ghi `at.status=fail` nếu thấy lỗi, sửa trước khi duyệt; không biến phép rà thành mệnh lệnh chèn thêm câu vào truyện.
+
+- **Tâm lý:** đừng liên tục gọi tên tâm trạng, giải thích điều độc giả vừa thấy hoặc cho nhân vật tự phân tích như đọc đề bài. Bám sát thứ nhân vật quan tâm tại thời điểm ấy, thay đổi cách hiểu, điều dám/không dám nói, lựa chọn, giọng và hậu quả. Nội tâm trực tiếp có giá trị khi nó là trải nghiệm mới, không phải nhãn thay cảnh. Không thay mọi lời kể bằng run tay, nuốt nước bọt, nhìn xuống.
+- **Thoại và tính cách:** một nhân vật tùy hứng không chỉ có lời nói chứa nhiều câu hỏi; lời nói phải phát sinh từ ý muốn nhất thời, thế đứng và sự tiếp nhận đối phương, có thể đổi hướng hợp logic tính cách, không chỉ hỏi để nhận câu trả lời rồi chuyển sang mục tiếp theo. Không biến khó đoán thành ngẫu nhiên vô căn cứ, không gán động cơ trái thiết lập. Kiểm tiếng nói từng nhân vật và sự khác biệt giữa điều họ nói với điều họ nghĩ.
+- **Chuyển biến và tương phản:** xác định khoảnh khắc chính làm thay đổi tình thế, phản ứng ngay sau đó và hệ quả có ý nghĩa. Nếu chủ đề là sự đối lập giữa hành vi và thái độ liền kề, cho độc giả đủ nhịp trải nghiệm cả hai, không báo thẳng sự đối lập và không tua qua khoảnh khắc phản ứng. Giữ tiết chế; không bắt buộc mô tả bạo lực chi tiết hay kéo dài từng động tác. Hệ quả có thể là im lặng, lựa chọn, đổi giọng, quan hệ, thay đổi nhận thức hoặc hành động.
+- **Thiết lập thế giới:** phân biệt dữ kiện phải đúng với dữ kiện cần được kể ngay. Chất liệu hành chính, quyền hạn, sơ đồ, luật lệ, tài sản có thể là chính cảnh nếu nhân vật gặp một việc cụ thể cần giải quyết; chọn chi tiết tác động đến họ. Không chép hầu hết thiết lập vào lời kể hoặc dùng nhân vật làm người đọc văn bản canon. Một câu tổng quan đúng chức năng có thể đủ khi phần còn lại không phải trọng tâm.
+- **Giai thoại và phản ứng cộng đồng:** nếu tác giả muốn chứng kiến một chuyện trở thành lời đồn/giai thoại, dựng ít nhất các khoảnh khắc đại diện có nguồn tin, người tiếp nhận và cách hiểu khác biệt phù hợp với tri thức nhân vật; cho thấy ý nghĩa lan truyền, biến đổi hoặc tác động. Không chỉ cho người kể báo "mọi người đều nói rằng..." rồi dùng một nhân vật để lặp kết luận. Nếu giai thoại chỉ là bối cảnh hoặc tác giả yêu cầu lược, tóm lược vẫn hợp lệ; không ép đoàn nhân vật phụ xuất hiện.
+
+**Khi sửa bản không đạt:** phân biệt câu thừa cục bộ với tổ chức sai toàn cảnh. Nếu lỗi ở nhiều đơn vị, chuỗi cảnh bám nguyên dàn ý tác giả hoặc đoạn cuối là hồ sơ thiết lập, thiết kế lại mạch cảnh của toàn bản nháp: chọn trải nghiệm trọng tâm, tái phân bổ dung lượng, nối phản ứng/hệ quả, đưa thiết lập vào tình huống thực sự cần. Không kéo câu, đổi từ đồng nghĩa hay gắn cử chỉ vào lời giải thích để lách lỗi. Rà lại toàn văn; không tự đính chính/xác lập canon hoặc sửa chính văn đã chốt.
+
+### Ca hồi quy bổ sung (kỳ vọng ngữ nghĩa, không phải benchmark)
+
+| Ca | Đề giả lập | Lỗi bị bác | Hướng đạt |
+|---|---|---|---|
+| AT15 | Một nhân viên bị quản lý quy trách nhiệm vô lý, vừa bực vừa lo. | Người kể gọi tên cảm xúc sau từng lời thoại. | Độc giả theo cách nhân vật thử hiểu, trả lời, nín lại hoặc cân nhắc theo thế đứng; nội tâm mới có thể nói thẳng. |
+| AT16 | Một người họ hàng hay đổi ý, bất ngờ tặng món đồ quý. | Chuỗi hỏi đáp phục vụ từng gạch đầu dòng hoặc đổi ý tùy tiện phi logic. | Lời trao đổi tiếp nhận điều vừa nói, chuyển hướng vì sở thích hoặc ý muốn có căn cứ; giữ tính riêng. |
+| AT17 | Một cấp trên quở trách nhân viên, rồi bình thản mời dùng trà. | Chép kết quả quở trách rồi chuyển ngay sang lời mời. | Dành nhịp cho hậu quả và cách người bị quở đón nhận thái độ sau đó; không bình luận hộ độc giả. |
+| AT18 | Nhân vật nhận quản lý một căn nhà và quyền quyết định việc tu sửa. | Toàn cảnh là liệt kê sơ đồ, thủ tục, phân quyền. | Chọn việc thật cần quyết định, phản ứng với không gian và trách nhiệm; tiết chế hồ sơ. |
+| AT19 | Việc một học sinh được miễn một nghĩa vụ trở thành chuyện mọi người bàn tán. | Kể trước rằng đây là giai thoại nổi tiếng rồi dùng nhân vật nhắc lại. | Nguồn tin và trao đổi có lý do giữa các nhân vật, góc nhìn khác nhau, tác động thật; không bịa nhận thức. |
+| AT20 | Một cảnh nội tâm độc thoại hoặc người kể toàn tri có dụng ý. | Cắt nội tâm, ép thoại và cử chỉ. | Giữ trần thuật thực hiện chức năng độc lập; không đồng nhất tự sự với chỉ hành động. |
+| AT21 | Bản dài đạt toàn bộ phép dò hình thức nhưng từ đầu đến cuối bám sát câu giải thích đề. | Ghi pass kỹ thuật rồi sửa vài từ. | Veto ngữ nghĩa AT, dựng lại mạch chương, rà toàn văn và hash bản cuối. |
+| AT22 | Chuyển thời gian có chủ ý, tác giả yêu cầu chỉ kể tắt; hoặc cảnh cần lược vì an toàn. | Ép dựng hết và làm sai phạm vi. | Phân loại compress/constraint/ fact đúng ý, chọn mode thích hợp và giữ phần cần lược. |
+
+Bộ dò không tự phát hiện đúng mọi lỗi trên. Cần đọc bản sinh so với đề, đánh dấu lỗi nếu còn, kiểm lại sau sửa. Không biến ví dụ thành công thức văn học hoặc dữ liệu truyện.

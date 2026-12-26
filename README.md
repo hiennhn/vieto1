@@ -4,7 +4,7 @@
 
 Vieto1 giúp bạn phát triển dàn ý thành cảnh truyện, viết tiếp theo điểm nhìn đã chọn và biên tập lời thoại theo giọng từng nhân vật. Khi rà bản thảo, Vieto1 đối chiếu diễn biến với dữ kiện bạn cung cấp và dùng Python để kiểm tra hình thức văn bản.
 
-[Phiên bản 1.17.0](CHANGELOG.md) · [Hướng dẫn kiểm định](references/release-workflow.md) · [Quy tắc sáng tác](SKILL.md)
+[Phiên bản 1.17.1](CHANGELOG.md) · [Hướng dẫn kiểm định](references/release-workflow.md) · [Quy tắc sáng tác](SKILL.md)
 
 ## Cài đặt trong Codex
 
@@ -36,6 +36,8 @@ Bộ kiểm tra dùng thư viện chuẩn Python và đã được thử trên P
 ```sh
 python3 -B -m unittest discover -s tests
 ```
+
+**Từ 1.17.1**, hãy tạo lại inventory và sổ rà theo schema 3. Sổ schema 2 không còn hợp lệ, kể cả khi bản thảo chưa thay đổi.
 
 Để kiểm một chương, thay draft.md bằng đường dẫn tới bản thảo UTF-8. Tạo sổ rà review.json theo [quy trình kiểm định](references/release-workflow.md) giữa hai lệnh.
 

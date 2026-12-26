@@ -8,7 +8,7 @@ from pathlib import Path
 RULE = re.compile(r'^\s{0,3}(?:-{3,}|\*{3,}|_{3,})\s*$')
 HEADING = re.compile(r'^\s{0,3}#{1,6}\s+\S')
 # Narrow, explicit non-story markers. Do not discard arbitrary italic prose.
-STATUS = re.compile(r'^\s*\*(?:Chương\s+[^*\n]{1,80}|Cảnh(?:\s+[^*\n]{1,80})?)\s*[—–-]\s*(?:bản thảo|đã xác lập|chưa xác lập|chính văn)[^\n]*\*\s*$',re.I)
+STATUS = re.compile(r'^\s*\*(?:(?:Hết\s+)?Chương\s+[^*\n]{1,80}|Cảnh(?:\s+[^*\n]{1,80})?)\s*[—–-]\s*(?:bản thảo|đã xác lập|chưa xác lập|chính văn)[^\n]*\*\s*$',re.I)
 END_NOTE = re.compile(r'^\s*\*{0,2}Hết chương(?:\s+[^\n*]{1,100})?\*{0,2}\s*\.?$',re.I)
 QUOTE_START = re.compile(r'^[“"‘«—]\s*\S')
 PHYSICAL_QUOTE = re.compile(r'^[“"«‘]\s*\S')

@@ -8,7 +8,9 @@ from check_prose import sections_from_markdown,is_dialogue_turn
 CHECKS=('interaction','language','voice','directness','layout','redundancy')
 SOFT=('ambiguous_dialogue','indirect_speech_candidates','physical_dialogue_candidates','depth_candidates','repeated_phrase_candidates','rhythm_candidates','classification_candidates')
 MODES={'scene','interiority','narration','summary','constraint','ellipsis','background'}
-SCHEMA_VERSION=2
+SCHEMA_VERSION=3
+INTENTS={"develop","fact","compress","constraint"}
+DEVELOPED_MODES={"scene","interiority","narration"}
 
 def inventory(data:bytes,min_words:int=0)->dict:
     raw=data.decode('utf-8-sig');base=report(raw,min_words);paragraphs=[]
@@ -25,10 +27,17 @@ def nonempty(x):return isinstance(x,str) and bool(x.strip())
 def valid_range(a,b,n):return type(a) is int and type(b) is int and 1<=a<=b<=n
 def norm(x):return ' '.join(unicodedata.normalize('NFC',x).split())
 
+def valid_witness(inv,w,a,b):
+    # Evidence must point to an actual physical paragraph of this final draft.
+    if not isinstance(w,dict):return False
+    pid=w.get('paragraph');excerpt=w.get('excerpt')
+    return (type(pid) is int and a<=pid<=b and nonempty(excerpt)
+            and norm(excerpt) in norm(inv['paragraphs'][pid-1]['text']))
+
 def validate(inv,review):
     errors=[]
     if not isinstance(review,dict):review={};errors.append('Sổ rà phải là JSON object.')
-    if review.get('schema_version')!=SCHEMA_VERSION:errors.append('Sai phiên bản schema sổ rà; cần schema 2.')
+    if review.get('schema_version')!=SCHEMA_VERSION:errors.append('Sai phiên bản schema sổ rà; cần schema 3.')
     if review.get('sha256')!=inv['sha256']:errors.append('Hash bản thảo không khớp; sổ rà đã cũ hoặc sai bản.')
     if type(review.get('min_words')) is not int or review['min_words']!=inv['min_words']:errors.append('Ngưỡng độ dài của sổ rà không khớp.')
     if not inv['form']['passed']:errors.append('Kiểm định định lượng hoặc bố cục không đạt.')
@@ -45,11 +54,19 @@ def validate(inv,review):
         checks=u.get('checks')
         if not isinstance(checks,dict) or any(checks.get(k)!='pass' for k in CHECKS):errors.append(f'Đơn vị {i}: thiếu hoặc chưa đạt một trong sáu mặt rà.')
         if not nonempty(u.get('evidence')):errors.append(f'Đơn vị {i}: thiếu căn cứ rà.')
+        at=u.get('at')
+        if (not isinstance(at,dict) or at.get('status')!='pass'
+                or not nonempty(at.get('reader_effect')) or not nonempty(at.get('challenge'))):
+            errors.append(f'Đơn vị {i}: thiếu hoặc chưa đạt rà chuyển hóa AT.')
+        elif (valid_range(a,b,n) and not valid_witness(inv,at.get('witness'),a,b)):
+            errors.append(f'Đơn vị {i}: chứng cứ AT không có trong đoạn đã rà.')
+        elif norm(at['reader_effect'])==norm(at['challenge']):
+            errors.append(f'Đơn vị {i}: chức năng tự sự và phép phản chứng AT bị trùng.')
     if expected!=n+1:errors.append(f'Chưa bao phủ toàn bộ {n} đoạn; vị trí kế tiếp {expected}.')
     g=review.get('global_review')
     if not isinstance(g,dict) or g.get('status')!='pass' or not nonempty(g.get('evidence')):errors.append('Thiếu hoặc chưa đạt rà chéo toàn chương.')
     nr=review.get('narrative_review');reqs=nr.get('requirements') if isinstance(nr,dict) else None
-    if not isinstance(nr,dict) or nr.get('status')!='pass' or not nonempty(nr.get('evidence')):errors.append('Thiếu hoặc chưa đạt rà chiều sâu NR/ND toàn văn.')
+    if not isinstance(nr,dict) or nr.get('status')!='pass' or not nonempty(nr.get('evidence')):errors.append('Thiếu hoặc chưa đạt rà chiều sâu NR/ND/AT toàn văn.')
     if not isinstance(reqs,list) or not reqs:errors.append('Thiếu đối chiếu yêu cầu trọng yếu.');reqs=[]
     seen_req=set()
     for i,q in enumerate(reqs,1):
@@ -60,6 +77,22 @@ def validate(inv,review):
         if not nonempty(q.get('requirement')) or q.get('status')!='pass' or not nonempty(q.get('evidence')):errors.append(f'Yêu cầu {i}: thiếu căn cứ hoặc chưa đạt.')
         if not isinstance(mode,str) or mode not in MODES:errors.append(f'Yêu cầu {i}: mode không hợp lệ.')
         if not valid_range(a,b,n):errors.append(f'Yêu cầu {i}: phạm vi bản thảo không hợp lệ.');continue
+        intent=q.get('intent')
+        if not isinstance(intent,str) or intent not in INTENTS:
+            errors.append(f'Yêu cầu {i}: thiếu phân loại chất liệu AT.')
+        elif (intent=='constraint') != (mode=='constraint'):
+            errors.append(f'Yêu cầu {i}: phạm vi constraint không nhất quán.')
+        elif intent=='develop':
+            if not isinstance(mode,str) or mode not in DEVELOPED_MODES:
+                errors.append(f'Yêu cầu {i}: trọng tâm cần triển khai, không thể chỉ báo/lược kể.')
+            witnesses=q.get('witnesses')
+            if not isinstance(witnesses,list) or not all(valid_witness(inv,w,a,b) for w in witnesses):
+                errors.append(f'Yêu cầu {i}: thiếu hoặc sai vị trí chứng cứ diễn biến.')
+            else:
+                ids=[w['paragraph'] for w in witnesses]
+                # One-paragraph excerpts can be genuinely complete; don't force padding.
+                if len(ids)<(2 if a<b else 1) or any(x>=y for x,y in zip(ids,ids[1:])):
+                    errors.append(f'Yêu cầu {i}: cần chứng cứ tiến trình theo thứ tự, ở các đoạn khác nhau nếu dải nhiều đoạn.')
         if mode in ('summary','ellipsis','background','narration','constraint') and not nonempty(q.get('reason')):errors.append(f'Yêu cầu {i}: thiếu lý do chọn cách kể/ràng buộc.')
         # A constraint can be satisfied by absence; an excerpt cannot prove absence.
         if mode!='constraint' or q.get('excerpt') is not None:
@@ -76,7 +109,7 @@ def validate(inv,review):
         seen.add(cid)
         if r.get('status')!='retained' or not nonempty(r.get('reason')):errors.append(f'Cảnh báo chưa giải quyết: {cid}.')
     for cid in sorted(valid-seen):errors.append(f'Chưa rà cảnh báo: {cid}.')
-    return {'passed':not errors,'schema_version':SCHEMA_VERSION,'sha256':inv['sha256'],'form_passed':inv['form']['passed'],'paragraph_count':n,'unit_count':len(units),'candidate_count':len(valid),'requirement_count':len(reqs),'errors':errors,'semantic_review_status':'declared_by_reviewer_not_verified','note':'Kiểm hình thức, độ bao phủ, hash và vị trí trích dẫn. Không xác minh yêu cầu có được liệt kê đủ hay nhận định ngữ nghĩa có đúng.'}
+    return {'passed':not errors,'schema_version':SCHEMA_VERSION,'sha256':inv['sha256'],'form_passed':inv['form']['passed'],'paragraph_count':n,'unit_count':len(units),'candidate_count':len(valid),'requirement_count':len(reqs),'errors':errors,'semantic_review_status':'declared_by_reviewer_not_verified','note':'Kiểm hình thức, độ bao phủ, hash, phân loại và vị trí chứng cứ AT. Không xác minh yêu cầu có được phân loại/liệt kê đúng hay nhận định ngữ nghĩa có đúng.'}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('manuscript',type=Path);p.add_argument('--min-words',type=int,default=0);g=p.add_mutually_exclusive_group(required=True);g.add_argument('--inventory',action='store_true');g.add_argument('--review',type=Path);a=p.parse_args()
