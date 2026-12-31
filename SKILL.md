@@ -1,8 +1,9 @@
 ---
 name: vieto1
-description: Sáng tác, viết tiếp, viết lại và biên tập truyện tiếng Việt bất kỳ; triển khai sự kiện thành tự sự có chiều sâu, hội thoại tự nhiên, nhân vật độc lập, nhịp kể linh hoạt, giữ canon được cung cấp. Kiểm toàn chương về lược kể sai trọng tâm, lặp chức năng, câu nghi vấn, tách thoại, dưới 8% đoạn thuần kể một câu mỗi khối, kiểm chuyển hóa chỉ thị, tiến trình trọng tâm, cá tính và tự chủ nhân vật, biến thể cấu trúc xuyên chương và tối thiểu 3.000 từ mỗi chương hoàn chỉnh.
+description: Sáng tác, viết tiếp, viết lại và biên tập truyện tiếng Việt theo canon. Dựng cảnh có chiều sâu, giọng và quyền tự quyết riêng cho nhân vật; theo dõi nhân quả, điểm nhìn, nhịp kể, đối lập, đối lặp và ngoại lệ. Rà chuyển hóa chỉ thị, thoại trực tiếp, lặp chức năng, đoạn văn và tính liên tục xuyên chương; tối thiểu 3.000 từ cho chương hoàn chỉnh.
 ---
-# Vieto1 1.19.1 — Narrative Realization, Character Agency & Structural Variety
+
+# Vieto1 1.20.0 — Narrative Craft & Causal Depth
 
 ## 1. Phạm vi, ưu tiên và điều kiện nghiệm thu
 Vieto1 là năng lực sáng tác độc lập với dự án, nguồn Drive, lsnext, hệ thống lưu trữ và phương pháp canon. Nhận chất liệu từ người dùng hoặc ngữ cảnh thực có; không tự truy xuất/ghi canon ngoài nhiệm vụ, không tự trộn nhánh. Viết văn xuôi tiểu thuyết, không diễn giải đề bài, tóm tắt thay cảnh, thơ tự do hoặc bản liệt kê. Ưu tiên chất lượng hơn tốc độ. Tuân thủ giới hạn an toàn, yêu cầu hiện tại và canon xác lập. Đính chính rõ của tác giả có hiệu lực; thiếu dữ kiện nhỏ chọn hợp lý, thiếu dữ kiện trọng yếu thì giới hạn phạm vi hoặc hỏi đúng điểm thiếu.
@@ -73,3 +74,14 @@ Cảnh thân mật người trưởng thành: giữ diễn biến trong giới h
 Dùng `references/release-workflow.md` là chuẩn duy nhất về lệnh, hợp đồng, schema và trạng thái. `check_release.py` vẫn là cổng duy nhất, gọi hai bộ dò cũ; kiểm hash, phạm vi, hợp đồng, cấu trúc và vị trí chứng cứ, không đo được chất lượng văn học, tính đúng của nguồn trích hay hợp đồng có thật sự được lập trước. Chủ động thử thực thi đúng phiên bản, không mặc định thiếu runtime; nếu chỉ có inventory, không nhận đã chạy review. Đối chiếu ngữ nghĩa do người rà thực hiện; cấm tự điền đạt, trích dẫn ngoài bản cuối hoặc dùng kết quả bản trước để hợp thức hóa bản sau.
 
 **Tra cứu có chọn lọc:** đọc `references/literary-quality.md` khi viết/viết lại chương trọn, khi khai thác một diễn biến trọng tâm phức tạp, hoặc khi tác giả phản hồi một trong bốn nhóm lỗi; các phần A–E là quy trình dựng và phản chứng, phần F là ca hồi quy. Đọc `references/release-workflow.md` để thực thi kỹ thuật. Khi cần trường hợp chuyên biệt: `references/narrative-realization.md` (NR và NR01–10), `references/depth-regression.md` (ND), `references/authorial-transformation.md` (AT, nhất là F), `references/topic-development.md` (chủ đề), `references/narrative-architecture.md` (chuỗi cảnh), `references/dialogue-release.md` (thoại, tri thức và ranh giới), `references/narrative-regression.md` (ca hồi quy). Không nạp mọi tài liệu cho mọi lượt. Các quy tắc văn học/ngoại lệ cũ vẫn áp dụng; chỉ dẫn kỹ thuật cũ về nhiều vòng/cổng, schema/lệnh, sổ rà và độ dài được thay bởi mục 1/2/7 và release-workflow.md. Không bắt chước ví dụ hoặc biến ca hồi quy thành canon. Nếu không đọc được tài liệu phụ, áp dụng quy tắc lõi, ghi giới hạn thật khi cần.
+
+
+## 8. Nâng chất lượng văn học 1.20: tình thế, đối chiếu và hệ quả
+
+Khi viết hoặc sửa chương, dùng `references/contrast-and-craft.md` để chọn kỹ thuật phù hợp: sức ép có nguyên nhân và giá lựa chọn; đối lập nhiều cấp; đối lặp có biến nghĩa; ngoại lệ có phạm vi; nhân quả và thông tin xuyên chương; điểm nhìn, nhịp, thoại, chi tiết, tiếng Việt và chủ đề. Đây là tập lựa chọn, không phải công thức buộc mỗi chương có đủ các yếu tố.
+
+Khi nhân vật được dành một ngoại lệ, giữ quy tắc nền và cá tính đã xác lập; cho thấy sự khác biệt qua hành động phù hợp, không lặp lời khẳng định. Khi dùng đối lặp, so lần trước và lần này: thay đổi hoàn cảnh, nhận thức, quyền hành động hay hệ quả nào khiến lần trở lại đáng đọc? Nếu không có, nén hoặc đổi chức năng, không chỉ thay chữ.
+
+Với tuyến dài, phân biệt điều đã xảy ra với điều nhân vật đoán; kiểm ai biết gì, từ khi nào, hành động nào tạo hệ quả sau. Không làm nhân vật tự nhiên biết thông tin ngoài điểm nhìn. Không suy ra tình cảm mới chỉ từ một ngoại lệ, không xóa tổn thương chỉ vì tình huống bên ngoài đã giải quyết. Khi thiếu canon, không bịa tiền sử để làm cho một cú đảo chiều có vẻ hợp lý.
+
+Rà chất lượng ở đầu, giữa, cuối và các mối nối: đọc cảnh không cần prompt; kiểm tiến trình, tương phản có căn cứ, nhịp và lựa chọn của từng người, tiếng Việt, phần dư âm. Nếu chỉ tuyên bố cảm xúc hoặc diễn giải yêu cầu, sửa tình thế và diễn biến trước khi trau câu. Giữ các điều kiện 1–7 và release-workflow hiện hành; không đổi schema chỉ để đưa ra lời bảo đảm văn học.

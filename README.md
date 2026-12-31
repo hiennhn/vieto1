@@ -4,7 +4,12 @@
 
 Vieto1 giúp bạn phát triển dàn ý thành cảnh truyện, viết tiếp theo điểm nhìn đã chọn và biên tập lời thoại theo giọng từng nhân vật. Khi rà bản thảo, Vieto1 đối chiếu diễn biến với dữ kiện bạn cung cấp và dùng Python để kiểm tra hình thức văn bản.
 
-[Phiên bản 1.19.1](CHANGELOG.md) · [Hướng dẫn kiểm định](references/release-workflow.md) · [Quy tắc sáng tác](SKILL.md)
+[Phiên bản 1.20.0](CHANGELOG.md) · [Hướng dẫn kiểm định](references/release-workflow.md) · [Quy tắc sáng tác](SKILL.md)
+
+## Điểm mới trong 1.20.0
+
+- Bổ sung [thi pháp đối chiếu và nhân quả](references/contrast-and-craft.md), từ bức ép, đối lập, đối lặp và ngoại lệ đến ngôn ngữ, điểm nhìn, nhịp và chủ đề. Đây là lựa chọn theo cảnh, không phải công thức bắt buộc.
+- Giữ cổng kỹ thuật schema 5 và các điều kiện trước đó. Bản công khai giữ nguyên các script và bộ kiểm thử kỹ thuật của 1.19.1; hướng dẫn mới không bắt buộc mọi cảnh phải có xung đột, đối lập hoặc ngoại lệ.
 
 ## Điểm mới trong 1.19.1
 

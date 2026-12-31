@@ -1,5 +1,12 @@
 # Lịch sử phiên bản
 
+## 1.20.0 — 31/12/2026 | Narrative Craft & Causal Depth
+
+- Bổ sung hướng dẫn đối chiếu, đối lặp, ngoại lệ, sức ép có nguyên nhân và nhân quả xuyên chương.
+- Mở rộng rà điểm nhìn, không gian, ngôn ngữ, nhịp, chủ đề; giữ các cổng kỹ thuật 1.19.1.
+- Tách sở thích tác giả khỏi quy tắc chung.
+- Giữ nguyên schema 5 và các script, chạy lại 151 ca unittest đạt. Các thử nghiệm ngắn không thay thế đánh giá văn học trên chương hoàn chỉnh.
+
 ## 1.19.1 — 31/12/2026
 
 - Ràng buộc không lược hoặc tóm gọn mọi lời nói nghe được đang diễn ra trong cảnh, bao gồm trao đổi phụ, lời dặn và phần kết.
