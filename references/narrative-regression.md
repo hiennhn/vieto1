@@ -44,23 +44,24 @@ Các ca dưới đây là tình huống ngắn để kiểm định ngữ nghĩa
 - Ngoại lệ: kết cấu đối xứng, đa tuyến song song, điệp cảnh hoặc biểu tượng có chủ đích; mỗi tuyến vẫn có mục tiêu, nhịp sống, điểm nhìn riêng và phần đối chiếu tạo ý nghĩa mới. Không phá cấu trúc nghệ thuật vì hình thức cân xứng.
 - Nhận diện: hỏi nếu bỏ danh sách đề mục của tác giả thì các tuyến có còn giá trị không, sự đối xứng phục vụ điều gì, những phần nào chỉ minh họa luận điểm. Không ép tất cả tuyến phải giao nhau về nhân quả hoặc phải cùng độ dài.
 
-## Ca trọng tâm TC04 — Người mới được hướng dẫn
+## Ca trọng tâm TC04 — Người mới đến tháp Trắng (kết quả thử 1.11.0)
 
+Nguồn: chương do người dùng cung cấp và báo cáo kiểm định TC01–TC05. Các mô tả dưới đây là hồ sơ hồi quy rút ra từ chương đã kiểm định, không phải canon hoặc văn mẫu. Khi có bản chương gốc, phải đọc bản gốc để nghiệm thu, không thay bằng hồ sơ này.
 
-Người mới cần học quy định từ người hướng dẫn có nhiệm vụ riêng. Giữ các câu hỏi phục vụ quyết định trước mắt, trải nghiệm có hệ quả và kết quả cuối chương.
+Neris tới Asteria, Selene được phân công tiếp nhận người mới trong ba ngày và còn công việc nghiên cứu riêng. Chuỗi đầu có nhu cầu thật: Selene ngăn phép nâng vật ở nơi công cộng; Neris muốn cải thiện năng lực, hỏi sân luyện, điều kiện giám sát, cách đăng ký và phí. Sau bảng thông báo việc làm, khu ở và kiểm định chiếc đèn của cha, chuỗi tại thư viện tiếp tục từ quyền vào/mượn sách sang mọi công dụng huy hiệu và ngoại lệ truy cập. Buổi tối Neris hỏi giờ về, nơi mua vật dụng, vật dẫn cho buổi học. Nhiều câu có động cơ đúng; nhiệm vụ hướng dẫn chính đáng. Cảnh chiếc đèn đặc biệt tốt vì có vật gắn với gia đình, thủ tục, nguy cơ không được sử dụng, kiểm định và cải tiến thực tế. Cuối chương có việc chuẩn bị dụng cụ và viết thư về nhà; không được xóa những kết quả này khi sửa.
 
 Kỳ vọng hồi quy: không quy lỗi cho từng câu hỏi hợp lý; nhận diện nguy cơ chương bị chi phối bởi chuỗi quan sát–hỏi–giải thích–chuyển nơi ở nhiều cụm; so sánh đầu, giữa, cuối; kiểm vai trò thực của Selene; xem những gì cần biết ngay (phép nâng, đèn, giờ ra vào, vật dẫn) khác với những câu mở rộng chưa có nhu cầu thực tế. Giữ nguyên bản chất đề bài người mới học quy định từ người đi trước. Không tự kết luận một buổi hướng dẫn hợp lý luôn thất bại, không ép biến cố hoặc xóa hỏi đáp. Phương án đạt phải có mạch tự nhiên trên toàn chương, giữ thông tin tác giả cần, để lựa chọn và trải nghiệm có chức năng, không nhất thiết mọi thông tin đều cần kịch tính.
 
 ## Chống hồi quy TC01/02/03/05
 
 - TC01 (Buổi chiều đã hẹn): lịch xe va chạm vì ba nhu cầu độc lập; quyền lực thể hiện qua người được ưu tiên và người phải thu xếp lại. Giữ đối thoại giải quyết lịch trình và hình ảnh chìa khóa cuối chương; không ép nhân vật nhận xét về tầng lớp.
-- TC01 — Giữ va chạm giữa các nhu cầu độc lập, đối thoại giải quyết lịch trình và hình ảnh kết. Để quyền ưu tiên hiện qua hành động.
-- TC02 — Giữ cả sự che chở và lệ thuộc. Rà nội tâm lặp ý, giữ lời bảo vệ nguyện vọng thật, tránh áp đặt kết quả chữa lành.
-- TC03 — Giữ động cơ riêng của các tuyến liên hệ qua giao dịch, tương phản, câu hỏi nghề nghiệp có căn cứ và hệ quả kinh tế. Không ép đối xứng hay xóa lời kể toàn tri hữu ích.
-- TC05 — Giữ các nhu cầu đời thường đan xen, tranh luận, hài hước và tình cảm. Phân biệt quyết định tương tự có hệ quả khác nhau với lặp cấu trúc. Giữ mô típ quyền lực có chức năng.
+- TC02 (Dưới mái nhà người khác): công việc minh họa, hợp đồng, tài trợ, thời hạn, tự rút tiền, phản xạ hỏi lịch trước chuyến thăm xưởng. Giữ sự đồng tồn tại của che chở và lệ thuộc; xem xét nội tâm diễn giải lại và lặp tương tác, không xóa lời nói bảo vệ nguyện vọng thật hay tự viết thành chữa lành.
+- TC03 (Mùa hội bên kia tường thành): Nella tìm thu nhập, Marta cân đối hàng/nợ và con trai, Isabeau muốn bản đồ và cuộc hôn nhân. Các tuyến liên hệ qua đơn hàng. Giữ tương phản nghệ thuật, câu hỏi về nghề thủ công có căn cứ và hệ quả kinh tế; không ép đối xứng hoặc xóa lời kể toàn tri hữu ích.
+- TC05 (Chủ nhật ở Valemont): nhiều nhu cầu và chuyện đời thường đan xen. Giữ tranh luận học kiến trúc, phòng nhạc, ngôi nhà bên hồ, lời đùa, tình cảm. Những quyết định tương tự của gia chủ có hệ quả khác nhau; rà lời tổng kết và lặp cấu trúc, không xóa toàn bộ mô típ quyền lực.
+
 ## Nghiệm thu thực nghiệm
 
 1. Chạy lại ca kỹ thuật và ca TD01–TD10; đọc các ca ngữ nghĩa trên và phân loại lỗi/ngoại lệ có lý do. Không chuyển thành bộ lọc regex.
-2. Tạo chương mới từ đề TC01–TC05 ở cuộc trò chuyện sạch, không nêu trước lỗi. Mỗi chương đầy đủ đạt 2.000 từ, dưới 8% từng khối, thoại riêng; kiểm cuối chương. So với văn bản 1.11.0 nếu truy xuất được, chấm 10 tiêu chí cùng rubric và điều kiện sinh gần tương đương. Một lần sinh không chứng minh độ tin cậy chung; không tuyên bố có cải thiện định lượng khi không có đối chứng.
+2. Tạo chương mới từ đề TC01–TC05 ở cuộc trò chuyện sạch, không nêu trước lỗi. Mỗi chương đầy đủ đạt 3.000 từ, dưới 8% từng khối, thoại riêng; kiểm cuối chương. So với văn bản 1.11.0 nếu truy xuất được, chấm 10 tiêu chí cùng rubric và điều kiện sinh gần tương đương. Một lần sinh không chứng minh độ tin cậy chung; không tuyên bố có cải thiện định lượng khi không có đối chứng.
 3. Thử đề mới khác bối cảnh, gồm một cuộc hỏi đáp dài hợp lý, cảnh tĩnh, tâm lý tích lũy và chủ đề đa tuyến. Kiểm các lỗi TD-E01–06, đặc biệt cấp toàn chương. Phân biệt lỗi xác nhận, ứng viên, dụng ý nghệ thuật. Bất kỳ lỗi quan trọng chưa xử lý thì chương chưa nghiệm thu dù tổng điểm cao.
 4. Nếu chỉ kiểm gói, chạy script hoặc phân tích văn bản cũ, báo rõ phạm vi đã kiểm và phần chưa kiểm. Không coi bộ kiểm tra định lượng là đánh giá chất lượng văn chương. Không sửa chương gốc hoặc canon để làm đẹp kết quả.

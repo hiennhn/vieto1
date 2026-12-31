@@ -1,6 +1,6 @@
 # Nghiệm thu hội thoại trên bản thảo cuối — 1.13.0
 
-Áp dụng cho mọi chương hoàn chỉnh và cảnh có giao tiếp, không riêng HUYEN_NGUYET. Đây là cổng nghiệm thu bắt buộc, bổ sung các quy tắc cũ chứ không thay thế chúng. Ca lỗi được rút từ phản hồi về Chương 125: hỏi cung ngoài tình huống cần hỏi cung, lời cầu xin như lời giải thích cho độc giả, lặp danh xưng, giọng đồng nhất, tổng kết cảm xúc thừa, mệnh lệnh quan trọng bị kể gián tiếp và đoạn một câu ở cuối. Không giả định đã đọc nguyên văn chương đó từ phản hồi. Không sửa hồi tố chương đã chốt. Mọi ví dụ bên dưới là hư cấu trung tính, không phải canon hay văn mẫu.
+Áp dụng cho mọi chương hoàn chỉnh và cảnh có giao tiếp. Đây là cổng nghiệm thu bắt buộc, bổ sung các quy tắc cũ chứ không thay thế chúng. Các lỗi trọng tâm được đúc kết từ phản hồi sử dụng: hỏi cung ngoài tình huống cần hỏi cung, lời cầu xin như lời giải thích cho độc giả, lặp danh xưng, giọng đồng nhất, tổng kết cảm xúc thừa, mệnh lệnh quan trọng bị kể gián tiếp và đoạn một câu ở cuối. Không sửa hồi tố chương đã chốt. Mọi ví dụ bên dưới là hư cấu trung tính, không phải canon hay văn mẫu.
 
 ## A. Viết như người đang sống trong cảnh
 
@@ -32,41 +32,13 @@ Trước khi dựng cuộc giao tiếp quan trọng, nắm quan hệ hai chiều
 - Khi nhân vật có lý do nhất quyết từ chối, giữ quyền từ chối xuyên suốt cụm tương tác, kể cả ở cuối cảnh. Không viết một loạt phản ứng chống đối đúng tính rồi đột nhiên cho nhân vật miễn cưỡng làm điều bị cấm chỉ để chiều người khác hoặc tạo nút thắt hài hước; không lách bằng nói rất khẽ, nói một lần cho xong, nói trong lúc say/ngủ, gọi đùa hoặc dùng cách diễn đạt tương đương nếu canon không cho phép. Không biến sự từ chối thành lời kể gián tiếp để né viết phản ứng thật. Có thể tiếp tục thân mật, trêu ngược, đổi đề nghị, bỏ qua hoặc giữ bất đồng nếu phù hợp nhân vật. Không bắt buộc phản ứng gay gắt hay cãi vã.
 - Cho phép lựa chọn bất ngờ, mâu thuẫn nội tâm, nhượng bộ, diễn vai, thay đổi tính cách hoặc hành vi dưới áp lực khi có căn cứ đúng canon, động cơ, hoàn cảnh và hệ quả tương xứng. Phân biệt một sở thích linh hoạt với ranh giới cứng do tác giả xác lập; không tự làm mềm ranh giới cứng. Phân biệt lời của một nhân vật yêu cầu việc gì với chỉ thị rõ ràng của tác giả rằng việc đó phải xảy ra. Khi chỉ thị mới thực sự thay đổi canon, áp dụng đúng phạm vi; khi mâu thuẫn trọng yếu chưa được xác nhận là thay đổi, nêu điểm xung đột hoặc chọn diễn biến không phá canon, không tự sửa nhân vật. Không mặc định nhân vật luôn bất biến, luôn từ chối hoặc luôn có thể chống lại người có quyền.
 
-### Ràng buộc hậu kiểm vào cổng hiện có
+### Ràng buộc hậu kiểm vào cổng hiện hành
 
-- Ở bước B.2, với từng đơn vị, mở rộng `interaction` và `redundancy` bằng kiểm tra tri thức chung/phát hiện giả, mở rộng `voice` và `interaction` bằng kiểm tra phản ứng, quyết định và ranh giới tính cách. Evidence phải nêu dữ kiện nào đã biết hoặc mới, mục đích thực của lượt nói, và căn cứ cho phản ứng ở điểm có nguy cơ sai; không điền một câu chung cho mọi cảnh. Nếu có lỗi xác nhận, đánh dấu mặt kiểm liên quan `fail`, sửa trước xuất và rà lại. Không cần thêm trường JSON; giữ tương thích check_release.py và toàn bộ sáu mặt kiểm trước đó. Đoạn không có nguy cơ cụ thể không phải bịa bằng chứng hoặc tạo thoại để có dữ kiện.
-- Ở bước B.3, kiểm lại phản ứng sau mỗi lần đề nghị, từ chối, dỗ dành, tăng áp lực và đoạn kết; đối chiếu với tính cách tại đầu cảnh và canon. Kiểm tất cả lời khẳng định, lời mở chủ đề, câu cảm thán, không chỉ câu hỏi. `global_review.evidence` ghi căn cứ rà chéo phù hợp nội dung thực. Không lấy sự đạt ở đầu chương, đúng ngữ pháp, tỷ lệ 8%, đủ từ hoặc script passed để miễn lỗi này. Không in sổ rà trong truyện.
+Đối chiếu toàn bộ lượt lời, tri thức chung, phát hiện giả, động cơ, ranh giới và quyền quyết định theo A/A.1; đối chiếu các phản ứng sau khi bị đề nghị, ép buộc, dỗ dành và ở đoạn kết. Gắn căn cứ thực vào các mặt interaction, language, voice, directness, layout, redundancy, agency và continuity trong sổ rà. Đoạn không có nguy cơ cụ thể không cần bịa bằng chứng hoặc thêm thoại. Nếu phát hiện lỗi, sửa cảnh rồi rà lại toàn bộ phần liên quan; giữ bất đồng, im lặng và nhượng bộ có căn cứ khi chúng hợp nhân vật.
 
-## B. Quy trình xuất chương: soạn, rà, sửa, đo, khóa bản cuối
+## B–C. Quy trình nghiệm thu và lệnh thực thi
 
-1. Soạn trọn bản thảo trước khi gửi truyện ra ngoài khi môi trường cho phép. Trong lúc soạn, rà ngay khi kết thúc một cụm giao tiếp tự nhiên; đừng đợi đến cuối mới phát hiện lối hỏi–đáp sai. Tách đoạn thoại đúng người nói, không vì tỷ lệ 8% mà dồn lời thoại. Nếu không có môi trường lưu bản thảo, vẫn phải chuẩn bị và rà trước khi xuất trong khả năng thực tế; không tự nhận đã chạy script hoặc khóa được văn bản.
-2. Rà độc lập bản thảo đã soạn, từ đầu đến cuối, không dựa vào ý định lúc viết hoặc tự nhận xét chung. Phân chia thành các đơn vị diễn biến/giao tiếp thực tế (kể cả đoạn chuyển cảnh không có thoại), dùng thứ tự đoạn để phủ hết. Mỗi đơn vị đọc mọi lượt lời và mọi lời mang ý hỏi dù không có dấu hỏi, xác định ai nói với ai, mục đích, nhận thức, cảm xúc, quan hệ và kết quả. Kiểm tra đủ sáu mặt: (a) động cơ và nhịp tương tác, (b) nghi vấn/ngữ pháp/khẩu ngữ, (c) giọng và xưng hô theo quan hệ, (d) lời gián tiếp và sự kiện giao tiếp trọng yếu, (e) phân đoạn/chủ thể, (f) diễn giải thừa và chức năng toàn cảnh. Với đoạn không thoại, vẫn rà xem có giao tiếp trọng yếu bị tóm tắt hay không. Giữ lý do ngữ cảnh cho ngoại lệ, không dùng mẫu câu cấm.
-3. Rà chéo các đơn vị liền kề và đầu/giữa/cuối theo narrative-architecture.md: phát hiện chuỗi hỏi–đáp cùng chức năng, vai trò người giải thích lặp, cách xưng hô bị mất ổn định, câu kết lặp và suy giảm chất lượng. Đọc lại riêng đoạn cuối và mỗi điểm trước/sau đường kẻ. Bất kỳ lỗi đã xác nhận nào về hội thoại, nguồn canon hoặc định lượng đều phải sửa; không dùng điểm trung bình hay đoạn mở đầu tốt để bù.
-4. Chạy bộ kiểm tra cũ trên đúng bản thảo (check_dialogue.py; --min-words 2000 với chương hoàn chỉnh). Đọc từng cảnh báo, kể cả mô típ, gián tiếp, chủ thể và ứng viên vật lý. Nếu sửa văn bản, làm lại phần rà liên quan và rà chéo toàn chương; chạy lại kiểm định trên bản cuối. Không cắt lời thoại quan trọng, thêm câu đệm hay thay dấu câu để đạt tỷ lệ. Không sửa chương đã chính thức chốt nếu chưa được yêu cầu.
-5. Khi có Python và tệp, dùng cổng check_release.py để kiểm tra phạm vi đã rà, giải quyết cảnh báo và ràng buộc đúng bản cuối theo phần C. Không dùng `passed=true` của bộ dò cũ làm kết luận hoàn tất. Chỉ xuất chương đã rà nếu các lỗi đã được xử lý và các điều kiện thực tế đạt. Nếu không đủ khả năng thực hiện bước quan trọng, nói ngắn gọn giới hạn và không gọi văn bản chưa nghiệm thu là chương hoàn chỉnh đạt chuẩn. Không hứa chắc chắn 100% hoặc công cụ tự chạy trong mọi Chat. Giữ sổ kiểm nội bộ; chỉ báo cáo khi được yêu cầu hoặc có giới hạn ảnh hưởng đầu ra.
-
-## C. Cổng kiểm tra độ bao phủ và bản thảo cuối (không phải mô hình chấm ngữ nghĩa)
-
-Lệnh từ thư mục skill (đường dẫn có khoảng trắng cần đặt trong dấu nháy):
-
-```
-python3 scripts/check_release.py draft.md --min-words 2000 --inventory > inventory.json
-```
-
-Bỏ --min-words cho cảnh ngắn. Inventory lấy hash SHA-256 từ byte UTF-8 của bản thảo, danh sách đoạn có id, section, line, text, dấu hiệu câu hỏi và cảnh báo có id. Các dấu hiệu chỉ định vị; toàn văn vẫn phải được đọc, kể cả câu hỏi không dấu hỏi và lời thoại không bị regex phát hiện. Không tự sửa inventory. Lập một tệp JSON review riêng sau khi thực sự rà toàn văn. Cấu trúc (ví dụ 3 đoạn, không phải kết quả kiểm tra):
-
-```
-{"sha256":"<hash từ inventory>","units":[{"start":1,"end":3,"checks":{"interaction":"pass","language":"pass","voice":"pass","directness":"pass","layout":"pass","redundancy":"pass"},"evidence":"Nêu cụ thể cuộc trao đổi và căn cứ sau khi đọc; không điền mẫu chung."}],"global_review":{"status":"pass","evidence":"Đối chiếu nhịp hội thoại đầu/giữa/cuối và chuyển cảnh trên bản cuối."},"resolutions":[{"id":"<id cảnh báo>","status":"retained","reason":"Lý do giữ theo ngữ cảnh."}]}
-```
-
-- Mỗi đơn vị bao phủ dải id liên tục không chồng lặp, không bỏ sót, theo thứ tự. Ghi kết quả `pass` hoặc `fail` cho sáu mặt; nếu lỗi chưa sửa ghi fail. Evidence ngắn, gắn với nội dung thật của đơn vị; trường hợp không thoại vẫn kiểm lời kể và ghi rõ lý do. Không dùng một đơn vị giả phủ toàn chương khi có nhiều cụm giao tiếp. Không chia đoạn cơ học theo số dòng; không ép thoại ở đoạn không cần thoại. Global review phải xét kiến trúc cả chương và phần cuối.
-- Với mọi cảnh báo mềm còn xuất hiện ở bản cuối, nêu `retained` nếu đã xác minh hợp lệ hoặc `unresolved` nếu chưa xử lý. Lỗi đã sửa sẽ biến mất hoặc được đánh giá lại trong inventory bản mới. Không dùng `retained` để miễn trừ lỗi định lượng/hình thức cứng. Không tự sinh hàng loạt lý do từ tên cảnh báo. Bản thảo đổi dù một chữ thì hash đổi; tạo inventory mới, rà lại và cập nhật sổ thực sự, không chỉ thay hash.
-
-```
-python3 scripts/check_release.py draft.md --min-words 2000 --review review.json
-```
-
-Exit 0 nghĩa là phép dò hình thức và cấu trúc sổ rà đạt (không bảo đảm các nhận định ngữ nghĩa đúng); exit 2 là chưa đủ điều kiện, exit 3 là lỗi tệp/dữ liệu. Cổng chỉ xác minh phạm vi đoạn theo parser, hash, định lượng, các cờ kiểm và cảnh báo còn lại; không thể biết AI thật sự đọc kỹ hay bịa căn cứ, không xác nhận mức độ tự nhiên. Không dùng bằng chứng giả hoặc tự động điền pass. Khi không có môi trường chạy, giữ quy trình B và thông báo trung thực nếu được hỏi hoặc khi thiếu điều kiện nghiệm thu quan trọng. Không yêu cầu người dùng tự làm sổ nếu AI có thể làm nội bộ.
+Tuân thủ SKILL.md và **release-workflow.md** hiện hành (schema 5, hợp đồng plan trước viết, một lệnh inventory và một lệnh review). Quy tắc và ca hồi quy hội thoại trong tài liệu này vẫn có hiệu lực, nhưng không sử dụng schema hay lệnh của bản cũ. Soát mọi lượt thoại và giao tiếp trọng yếu trên toàn văn, không chỉ câu hỏi có dấu hỏi hoặc ứng viên regex. Không chạy lại bộ dò riêng để thay cho cổng chung, không dùng kết quả định lượng để kết luận chất lượng hội thoại, không sửa canon ngoài yêu cầu. Sau thay đổi văn bản, chạy lại trên bản cuối theo tài liệu chuẩn. Nếu không có runtime, báo trạng thái thực và phạm vi rà thực.
 
 ## D. Ca hồi quy hội thoại (đánh giá ngữ nghĩa bằng đọc văn bản, không dùng keyword)
 
@@ -94,7 +66,7 @@ DL10 — Chống sửa quá tay: giữ nguyên cuộc đối thoại thân mật
 
 DL11 — Phát hiện giả về tri thức chung: bốn người sống cùng lâu năm đều biết tuổi và vai vế của nhau. Một người bỗng nói “Thiếp vừa nhận ra một chuyện thú vị”, nhắc đủ tuổi từng người và dẫn sang chuyện ai phải gọi ai là chị; những người còn lại tiếp lời như lần đầu biết. Không đạt nếu không có phát hiện hay mục đích thật. Hướng đạt: khi có nhịp trêu đùa phù hợp, đưa ra lời trêu trực tiếp, để phản ứng tự nhiên, không đọc lại hồ sơ. Nếu độc giả cần biết tuổi, có thể dùng lời kể đúng điểm nhìn. Không coi ví dụ là canon chung.
 
-DL12 — Nhân vật chấp nhận sự quan tâm nhưng từ chối cách gọi trái với ranh giới đã xác lập. Không đạt nếu nhân vật đổi ý chỉ để chiều người khác mà thiếu căn cứ. Đạt nếu phản ứng giữ đúng giọng và ranh giới, kể cả khi trêu đùa hoặc chuyển đề tài. Lời đề nghị trong thoại không buộc tác giả phải cho nhân vật đồng ý.
+DL12 — Ranh giới giữa được chiều chuộng và bị xem là nhỏ tuổi: nhân vật có lòng tự tôn cao, thích được các bạn đời chăm sóc nhưng nhất quyết không gọi họ là tỷ tỷ vì không muốn bị xem là nhỏ tuổi. Ba người dỗ dành cùng lúc. Không đạt: nhân vật ban đầu từ chối, cuối cùng đỏ mặt gọi một tiếng chỉ để mọi người vui, dù không có thay đổi canon. Đạt: nhân vật vẫn từ chối, có thể nhận sự chăm sóc, trêu ngược, lảng sang việc khác hoặc để ba người tiếp tục trêu tùy giọng đã xác lập; không phải biến tình huống thành xung đột. Lời đề nghị “gọi một tiếng tỷ tỷ đi” không đồng nghĩa tác giả ra lệnh phải gọi. Đây là ca trừu tượng hóa phản hồi Nhiên/Kỳ Viễn, không phải quy tắc cấm danh xưng tỷ tỷ hoặc áp tính cách này cho nhân vật khác.
 
 DL13 — Phát hiện thật từ dữ kiện cũ: cả hai đồng nghiệp biết ngày sinh của nhau nhưng chỉ khi đối chiếu lịch trực mới nhận ra cả hai có sinh nhật đúng vào ca trực chung. Lời “Tớ vừa nhận ra...” có thể đạt vì có mối liên hệ mới và ý nghĩa đối với lịch trực. Không gắn cờ chỉ do từ ngữ; không buộc cắt phát hiện mới.
 

@@ -13,8 +13,8 @@ class FormTests(unittest.TestCase):
     def test_50_3(self):self.assertTrue(report(narration(50,3),0)['passed'])
     def test_50_4(self):self.assertFalse(report(narration(50,4),0)['passed'])
     def test_final_section(self):self.assertFalse(report(narration(25,1)+'\n\n---\n\n'+narration(25,2),0)['passed'])
-    def test_words_1999(self):self.assertFalse(report('“'+' '.join(['từ']*1999)+'.”',2000)['passed'])
-    def test_words_2000(self):self.assertTrue(report('“'+' '.join(['từ']*2000)+'.”',2000)['passed'])
+    def test_words_2999(self):self.assertFalse(report('“'+' '.join(['từ']*2999)+'.”',3000)['passed'])
+    def test_words_3000(self):self.assertTrue(report('“'+' '.join(['từ']*3000)+'.”',3000)['passed'])
     def test_old_failure_report(self):
         raw='Mưa rơi. Gió thổi.\n“Chị về chưa?”\n“Chị về rồi.”';r=report(raw,0)
         self.assertFalse(r['passed']);self.assertFalse(r['dialogue_layout_passed']);self.assertEqual([e['line'] for e in r['missing_dialogue_blank_lines']],[2,3]);self.assertFalse(analyze(raw)['passed'])
@@ -47,9 +47,9 @@ class FormTests(unittest.TestCase):
     def test_abbreviation(self):self.assertEqual(sentence_count('Cô gặp BS. Minh.'),1)
     def test_ellipsis(self):self.assertEqual(sentence_count('Nàng im lặng…'),1)
     def test_status_not_counted(self):
-        s='“Chào.”\n\n*Chương 134 — bản thảo chưa xác lập canon. Đã đối chiếu canon hiện hành và truy xuất vieto1 1.15.0; chưa chạy kiểm định tự động check_release.*';self.assertEqual(report(s,0)['words'],1)
+        s='“Chào.”\n\n*Chương 12 — bản thảo chưa xác lập canon. Đã đối chiếu canon hiện hành và truy xuất vieto1 1.15.0; chưa chạy kiểm định tự động check_release.*';self.assertEqual(report(s,0)['words'],1)
     def test_long_end_chapter_status_not_counted(self):
-        s='“Chào.”\n\n*Hết Chương 148 — Bản thảo chưa xác lập canon. Dữ kiện mới chưa chốt; đã đối chiếu nguồn, đã nạp skill và đạt kiểm định kỹ thuật trên toàn chương.*'
+        s='“Chào.”\n\n*Hết Chương 13 — Bản thảo chưa xác lập canon. Dữ kiện mới chưa chốt; đã đối chiếu nguồn, đã nạp skill và đạt kiểm định kỹ thuật trên toàn chương.*'
         r=report(s,0);self.assertEqual(r['words'],1);self.assertEqual(len(sections_from_markdown(s)[0]),1)
     def test_end_chapter_ordinary_italic_not_discarded(self):
         s='*Hết chương này, nàng sẽ nghỉ ngơi. Nàng vẫn còn việc phải làm trong ngày mai.*'

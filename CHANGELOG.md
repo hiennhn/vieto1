@@ -1,5 +1,20 @@
 # Lịch sử phiên bản
 
+## 1.19.0 — 31/12/2026
+
+- Nâng cấp NR/ND: nhận diện diễn biến trọng tâm cần triển khai, phân bố dung lượng theo ý nghĩa và kiểm bằng chứng tiến trình thay vì tóm lược.
+- Nâng cấp AT: lập hợp đồng ý định `plan.json` trước khi viết; sổ rà schema 5 gắn hash hợp đồng và bản thảo, đối chiếu đầy đủ các yêu cầu và phân loại ban đầu.
+- Character Voice & Agency: kiểm giọng, tri thức, mục đích, phản ứng, hành động và giới hạn riêng của nhân vật; không ép xung đột trái tính cách.
+- Redundancy: so sánh dấu vân tay cấu trúc cảnh, chức năng tương tác và mô típ trước đó có nguồn thật; phân biệt lặp vô nghĩa với lặp có dụng ý.
+- Thống nhất một quy trình thực thi, bổ sung 25 tình huống hồi quy ngữ nghĩa. 142 ca unittest kỹ thuật và hai cảnh thử đã qua cổng kiểm định; kết quả kỹ thuật không bảo đảm chất lượng văn học.
+- Giữ sàn 3.000 đơn vị cách trắng/chương hoàn chỉnh, tỷ lệ dưới 8% từng khối và quy tắc tách thoại. Schema 4 trở về trước không còn hợp lệ.
+
+## 1.18.0 — 27/12/2026
+
+- Tăng sàn độ dài chương hoàn chỉnh lên 3.000 đơn vị cách trắng, không áp cho cảnh và đoạn lẻ.
+- Bổ sung nhất quán giọng xuyên chương, xưng hô theo cặp giao tiếp và căn cứ nguồn.
+- Schema 4 kiểm mức bao phủ lượt thoại và trích dẫn đối chiếu trên bản cuối.
+
 ## 1.17.1
 
 - Rà từng cảnh theo trải nghiệm của người đọc. Bổ sung các ca AT15–AT21 về tâm lý, tính cách, chuyển biến và bối cảnh.
