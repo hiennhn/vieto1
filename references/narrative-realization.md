@@ -65,7 +65,7 @@ Hướng đạt: ông cho khách xem bản mẫu khác trong khi chú ý tiếng
 
 Yêu cầu: hai người tranh luận về việc ai sẽ đi giao thuốc, người thứ ba đang đợi quyết định.
 Không đạt: «Họ tranh cãi khá lâu, ai cũng có lý do riêng, khiến người kia sốt ruột.» rồi chuyển sang việc khác dù cuộc tranh luận là trọng tâm.
-Hướng đạt: dựng những lượt lời làm thay đổi hoặc bộc lộ lựa chọn, và phản ứng của người đang đợi ở điểm phù hợp. Không bắt mỗi người đều phải nói; nếu tác giả chỉ yêu cầu tóm tắt cuộc tranh luận đã qua thì lời kể gián tiếp có thể đạt.
+Hướng đạt: dựng toàn bộ lượt lời nghe được thực sự diễn ra trong cảnh, không chỉ các lượt làm thay đổi hoặc bộc lộ lựa chọn; giữ phản ứng của người đang đợi ở điểm phù hợp. Không bắt mỗi người đều phải nói; nếu tác giả chỉ yêu cầu tóm tắt cuộc tranh luận đã qua thì lời kể gián tiếp có thể đạt.
 
 ### NR05 — Quan hệ bị tuyên bố thay cho hiện diện trong đời sống
 
@@ -105,4 +105,4 @@ Hướng đạt: thể hiện phần cân nhắc qua dữ kiện, lựa chọn, 
 
 ## F. Nghiệm thu bản nâng cấp
 
-Kiểm định từng ca bằng đọc ngữ nghĩa và phản ví dụ, giữ TD01–TD10, TD-E và DL01–DL16 cùng toàn bộ quy tắc cũ. Khi kiểm thử hành vi thực tế, dùng đề mới ngoài ví dụ, gồm ít nhất một cảnh không thoại, một cảnh đời thường, một cảnh giả tưởng hoặc thể loại khác, một đoạn nội tâm/tóm lược hợp lệ, và một chương hoàn chỉnh có nhiều yêu cầu. Đối chiếu bản thảo thật từ đầu đến cuối với chỉ thị và nguồn canon nếu có. Báo riêng việc đã nạp tài liệu, kiểm thử cấu trúc, kiểm thử ngữ nghĩa trên mẫu, kiểm thử sáng tác độc lập và kiểm định kỹ thuật thực chạy. Không gọi sự hiện diện của ca kiểm thử là bằng chứng tất cả hành vi đã đạt. Không biến rubric thành danh sách câu cấm, mẫu đoạn hay định lượng mới.
+Kiểm định từng ca bằng đọc ngữ nghĩa và phản ví dụ, giữ TD01–TD10, TD-E và DL01–DL17 cùng toàn bộ quy tắc cũ. Khi kiểm thử hành vi thực tế, dùng đề mới ngoài ví dụ, gồm ít nhất một cảnh không thoại, một cảnh đời thường, một cảnh giả tưởng hoặc thể loại khác, một đoạn nội tâm/tóm lược hợp lệ, và một chương hoàn chỉnh có nhiều yêu cầu. Đối chiếu bản thảo thật từ đầu đến cuối với chỉ thị và nguồn canon nếu có. Báo riêng việc đã nạp tài liệu, kiểm thử cấu trúc, kiểm thử ngữ nghĩa trên mẫu, kiểm thử sáng tác độc lập và kiểm định kỹ thuật thực chạy. Không gọi sự hiện diện của ca kiểm thử là bằng chứng tất cả hành vi đã đạt. Không biến rubric thành danh sách câu cấm, mẫu đoạn hay định lượng mới.

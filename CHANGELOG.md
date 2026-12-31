@@ -1,5 +1,12 @@
 # Lịch sử phiên bản
 
+## 1.19.1 — 31/12/2026
+
+- Ràng buộc không lược hoặc tóm gọn mọi lời nói nghe được đang diễn ra trong cảnh, bao gồm trao đổi phụ, lời dặn và phần kết.
+- Rà trực tiếp toàn văn, giữ ngoại lệ ngoài cảnh, điểm nhìn không nghe được, yêu cầu lược rõ của tác giả và lược cảnh an toàn; không lấy chống lặp hoặc nhịp độ làm lý do lược thoại.
+- Mở rộng bộ dò ứng viên lời gián tiếp; schema 5 yêu cầu speech_disposition hợp lệ cho ứng viên còn giữ. Không thay thế đánh giá ngữ nghĩa bằng regex.
+- 151 ca unittest kỹ thuật đạt, giữ nguyên ngưỡng độ dài và tỷ lệ từng khối.
+
 ## 1.19.0 — 31/12/2026
 
 - Nâng cấp NR/ND: nhận diện diễn biến trọng tâm cần triển khai, phân bố dung lượng theo ý nghĩa và kiểm bằng chứng tiến trình thay vì tóm lược.

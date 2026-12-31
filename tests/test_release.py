@@ -38,7 +38,7 @@ def fixture(raw=RAW,min_words=0,intent='develop'):
        'global_review':{'status':'pass','evidence':'Giả lập.','repetition':{'status':'pass','scope':'standalone','sources':[],
                        'evidence':'Giả lập đối chiếu.','comparisons':[compare_unit(i,1,unit)]}},
        'narrative_review':{'status':'pass','evidence':'Giả lập.','requirements':[q]},
-       'resolutions':[{'id':c['id'],'status':'retained','reason':'Giả lập.'} for c in i['candidates']]}
+       'resolutions':[{'id':c['id'],'status':'retained','reason':'Giả lập.',**({'speech_disposition':'not_speech_summary'} if c['kind']=='indirect_speech_candidates' else {})} for c in i['candidates']]}
     return i,r
 
 class GateTests(unittest.TestCase):
@@ -65,6 +65,25 @@ class GateTests(unittest.TestCase):
     def test_candidate_unresolved(self):self.i,self.r=fixture('“Chị về chưa?” Mai hỏi. Lan đáp: “Rồi.”'.encode());self.r['resolutions'][0]['status']='unresolved';self.check_fail()
     def test_candidate_duplicate(self):self.i,self.r=fixture('“Chị về chưa?” Mai hỏi. Lan đáp: “Rồi.”'.encode());self.r['resolutions']*=2;self.check_fail()
     def test_candidate_unknown(self):self.r['resolutions'].append({'id':'x','status':'retained','reason':'giả'});self.check_fail()
+    def test_indirect_disposition_required(self):
+        self.i,self.r=fixture('Hôm qua cô nói rằng trời mưa. Anh vẫn nhớ hôm ấy.'.encode())
+        q=next(q for q in self.r['resolutions'] if q['id'].startswith('indirect_speech_candidates:'))
+        q.pop('speech_disposition');self.check_fail()
+    def test_indirect_in_scene_summary_cannot_be_retained(self):
+        self.i,self.r=fixture('Cô dặn người hầu thu dọn bàn. Anh đứng đợi.'.encode())
+        q=next(q for q in self.r['resolutions'] if q['id'].startswith('indirect_speech_candidates:'))
+        q['speech_disposition']='in_scene_summary';self.check_fail()
+    def test_indirect_offstage_classification_accepted(self):
+        self.i,self.r=fixture('Hôm qua cô nói rằng trời mưa. Anh vẫn nhớ hôm ấy.'.encode())
+        q=next(q for q in self.r['resolutions'] if q['id'].startswith('indirect_speech_candidates:'))
+        q.update(speech_disposition='offstage_history',reason='Hôm qua, ngoài cảnh hiện tại.')
+        self.assertTrue(validate(self.i,self.r)['passed'])
+    def test_indirect_disposition_bad_type(self):
+        self.i,self.r=fixture('Cô giải thích cặn kẽ. Anh đứng đợi.'.encode())
+        q=next(q for q in self.r['resolutions'] if q['id'].startswith('indirect_speech_candidates:'))
+        q['speech_disposition']=['offstage_history'];self.check_fail()
+    def test_directness_fail_even_without_candidate(self):
+        self.r['units'][0]['checks']['directness']='fail';self.check_fail()
     def test_does_not_claim_semantics(self):self.assertEqual(validate(self.i,self.r)['semantic_review_status'],'declared_by_reviewer_not_verified')
     # Schema 3: retained NR/ND evidence and AT witnesses
     def test_schema_old(self):self.r['schema_version']=2;self.check_fail()

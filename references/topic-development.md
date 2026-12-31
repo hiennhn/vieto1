@@ -72,7 +72,7 @@ Hướng đạt: Qua một ngày có thay đổi lịch trình, mỗi người x
 
 ### TD07 — Cảnh không cần thoại
 
-Đạt: Người dùng muốn khám phá cách một nhân vật có đặc quyền sống khác với người thường. Cảnh theo điểm nhìn của nhân viên giao hàng, đối chiếu hai thủ tục tiếp nhận hàng khi cùng một sự việc được xử lý ở hai nơi. Trần thuật và quan sát đủ thể hiện chủ đề; không thêm một nhân vật hỏi vì sao có đặc quyền chỉ để tạo lời thoại. Nếu có giao tiếp trọng yếu, vẫn dựng trực tiếp.
+Đạt: Người dùng muốn khám phá cách một nhân vật có đặc quyền sống khác với người thường. Cảnh theo điểm nhìn của nhân viên giao hàng, đối chiếu hai thủ tục tiếp nhận hàng khi cùng một sự việc được xử lý ở hai nơi. Trần thuật và quan sát đủ thể hiện chủ đề; không thêm một nhân vật hỏi vì sao có đặc quyền chỉ để tạo lời thoại. Nếu có lời nói nghe được đang diễn ra trong cảnh, vẫn dựng trực tiếp toàn bộ.
 
 ### TD08 — Ngụy trang lỗi bằng hành động và lời khẳng định
 

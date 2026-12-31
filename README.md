@@ -4,9 +4,13 @@
 
 Vieto1 giúp bạn phát triển dàn ý thành cảnh truyện, viết tiếp theo điểm nhìn đã chọn và biên tập lời thoại theo giọng từng nhân vật. Khi rà bản thảo, Vieto1 đối chiếu diễn biến với dữ kiện bạn cung cấp và dùng Python để kiểm tra hình thức văn bản.
 
-[Phiên bản 1.19.0](CHANGELOG.md) · [Hướng dẫn kiểm định](references/release-workflow.md) · [Quy tắc sáng tác](SKILL.md)
+[Phiên bản 1.19.1](CHANGELOG.md) · [Hướng dẫn kiểm định](references/release-workflow.md) · [Quy tắc sáng tác](SKILL.md)
 
-## Điểm mới trong 1.19.0
+## Điểm mới trong 1.19.1
+
+- **Không lược thoại trong cảnh:** mọi lời nói nghe được đang diễn ra đều phải được viết trực tiếp, kể cả lời phụ và cuối cảnh. Bộ dò chỉ tạo ứng viên rà ngữ cảnh; giữ ứng viên lời gián tiếp phải khai phân loại hợp lệ.
+
+## Nền tảng 1.19.0
 
 - **NR/ND:** dựng trọn quá trình trọng tâm, phân biệt lược kể sai với nén có chủ ý.
 - **AT:** đối chiếu hợp đồng ý định đã lập trước khi viết với bằng chứng trên bản cuối.
@@ -34,7 +38,7 @@ Nếu đã có thư mục `.agents/skills/vieto1`, hãy kiểm tra phiên bản 
 
 **Biên tập bản thảo**
 
-> $vieto1 Rà đoạn dưới đây. Giữ nguyên thứ tự sự kiện và cách xưng hô. Rút gọn những câu thoại nhắc lại điều cả hai nhân vật đã biết.
+> $vieto1 Rà đoạn dưới đây. Giữ nguyên thứ tự sự kiện và cách xưng hô. Bỏ lượt giao tiếp trùng chức năng không cần thiết; giữ đầy đủ lời nói thực sự diễn ra.
 
 Dán bản thảo sau yêu cầu. Nếu viết tiếp một chương, hãy cung cấp đoạn kết trước đó và những chi tiết cần giữ nhất quán. Với chương hoàn chỉnh, Vieto1 kiểm tra độ dài tối thiểu 3.000 đơn vị cách trắng và tỷ lệ đoạn thuần kể một câu dưới 8% trong từng khối.
 
@@ -46,7 +50,7 @@ Bộ kiểm tra dùng thư viện chuẩn Python và đã được thử trên P
 python3 -B -m unittest discover -s tests
 ```
 
-**Từ 1.19.0**, quy trình sử dụng schema 5: lập hợp đồng ý định `plan.json` trước khi viết, đối chiếu yêu cầu và trích dẫn thực trên bản cuối. Sổ schema cũ không còn hợp lệ, kể cả khi bản thảo chưa thay đổi.
+**Từ 1.19.0**, quy trình sử dụng schema 5: lập hợp đồng ý định `plan.json` trước khi viết, đối chiếu yêu cầu và trích dẫn thực trên bản cuối. Sổ schema cũ không còn hợp lệ, kể cả khi bản thảo chưa thay đổi. Từ 1.19.1, ứng viên lời gián tiếp được giữ phải có speech_disposition hợp lệ.
 
 Để kiểm một chương, thay `draft.md` bằng đường dẫn tới bản thảo UTF-8. Lập `plan.json` trước khi viết; sau đó tạo sổ rà `review.json` theo [quy trình kiểm định](references/release-workflow.md) giữa hai lệnh. Với cảnh hoặc đoạn lẻ, bỏ `--min-words 3000` và đặt đúng phạm vi trong plan.
 

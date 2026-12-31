@@ -9,6 +9,7 @@ CHECKS=('interaction','language','voice','directness','layout','redundancy')
 SOFT=('ambiguous_dialogue','indirect_speech_candidates','physical_dialogue_candidates','depth_candidates','repeated_phrase_candidates','rhythm_candidates','classification_candidates')
 MODES={'scene','interiority','narration','summary','constraint','ellipsis','background'}
 SCHEMA_VERSION=5
+SPEECH_DISPOSITIONS={"offstage_history","unheard_or_nonverbal","not_speech_summary","author_requested_ellipsis","safety_ellipsis"}
 CHAPTER_MIN_WORDS=3000
 INTENTS={"develop","fact","compress","constraint"}
 DEVELOPED_MODES={"scene","interiority","narration"}
@@ -263,13 +264,17 @@ def validate(inv,review):
     if seen_req!=set(planned):errors.append('Đối chiếu yêu cầu chưa phủ đúng toàn bộ ID hợp đồng ý định.')
     resolutions=review.get('resolutions')
     if not isinstance(resolutions,list):resolutions=[];errors.append('Thiếu danh sách xử lý cảnh báo.')
-    valid={c['id'] for c in inv['candidates']};seen=set()
+    candidate_kinds={c['id']:c['kind'] for c in inv['candidates']}
+    valid=set(candidate_kinds);seen=set()
     for r in resolutions:
         if not isinstance(r,dict) or not isinstance(r.get('id'),str):errors.append('Mục xử lý cảnh báo sai kiểu.');continue
         cid=r['id']
         if cid not in valid or cid in seen:errors.append(f'Cảnh báo không tồn tại hoặc bị ghi trùng: {cid}.')
         seen.add(cid)
         if r.get('status')!='retained' or not nonempty(r.get('reason')):errors.append(f'Cảnh báo chưa giải quyết: {cid}.')
+        if candidate_kinds.get(cid)=='indirect_speech_candidates' and r.get('status')=='retained':
+            disposition=r.get('speech_disposition')
+            if not isinstance(disposition,str) or disposition not in SPEECH_DISPOSITIONS:errors.append(f'Lời gián tiếp phải có phân loại giữ hợp lệ, không lược thoại trong cảnh: {cid}.')
     for cid in sorted(valid-seen):errors.append(f'Chưa rà cảnh báo: {cid}.')
     return {'passed':not errors,'schema_version':SCHEMA_VERSION,'sha256':inv['sha256'],'plan_sha256':inv.get('plan_sha256'),'form_passed':inv['form']['passed'],'paragraph_count':n,'unit_count':len(units),'candidate_count':len(valid),'requirement_count':len(reqs),'continuity_turn_count':len(covered),'continuity_pair_count':len(pairs),'errors':errors,'semantic_review_status':'declared_by_reviewer_not_verified','note':'Kiểm hình thức, hash bản thảo/hợp đồng, độ bao phủ yêu cầu, chứng cứ NR/ND/AT, nhân vật và bảng đối chiếu lặp. Không xác minh hợp đồng có lập trước/đủ ý tác giả hay nhận định văn học đúng.'}
 

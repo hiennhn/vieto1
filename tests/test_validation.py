@@ -38,6 +38,19 @@ class FormTests(unittest.TestCase):
         r=inspect_physical_dialogue('Tên cuốn sách là\n“Nhà cũ”');self.assertTrue(r['physical_dialogue_passed']);self.assertEqual(len(r['physical_dialogue_candidates']),1)
     def test_embedded_dialogue(self):self.assertFalse(report('Mưa rơi. Gió thổi. “Chị về chưa?”',0)['passed'])
     def test_indirect_candidate(self):self.assertTrue(report('Cô nói rằng hôm nay trời mưa. Anh nghe xong bước ra cửa.',0)['indirect_speech_candidates'])
+    def test_speech_summary_variants(self):
+        for excerpt in ('Nàng dặn nô tì thu dọn bàn.', 'Ông sai người hầu đi lấy xe.', 'Cô giải thích cặn kẽ về lịch trình.', 'Họ bàn bạc rất lâu.', 'Hai người trao đổi thêm vài câu.', 'Sau khi thương lượng, cô đi về.', 'Cô nói thêm mấy câu.', 'Họ bàn xong rồi.'):
+            with self.subTest(excerpt=excerpt):
+                self.assertTrue(report(excerpt+' Trời đã tối.',0)['indirect_speech_candidates'])
+    def test_speech_summary_soft_and_final_section(self):
+        r=report('“Vâng.”\n\n---\n\nCô dặn người hầu chuẩn bị xe. Trời đã tối.',0)
+        self.assertTrue(r['passed']);self.assertEqual(r['indirect_speech_candidates'][0]['section'],2)
+    def test_direct_quote_not_indirect(self):
+        r=report('“Hôm qua cô nói rằng trời mưa.” Mai đặt túi xuống.',0)
+        self.assertFalse(r['indirect_speech_candidates'])
+    def test_silence_not_summary(self):
+        r=report('“Chị muốn đi không?”\n\nLan im lặng. Cô đặt túi xuống.',0)
+        self.assertFalse(r['indirect_speech_candidates'])
     def test_motif(self):self.assertTrue(report('Cô chỉnh tay áo. Trời tối.\n\n---\n\nCô vuốt tay áo. Gió thổi.',0)['motif_candidates'])
     def test_heading_and_rule(self):self.assertTrue(report('# Chương\n“Chị về chưa?”\n---\n“Rồi.”',0)['passed'])
     def test_fenced_ignored(self):self.assertFalse(inspect_physical_dialogue('```txt\n“Chị về chưa?”\n“Rồi.”\n```')['missing_dialogue_blank_lines'])

@@ -1,6 +1,6 @@
 # Nghiệm thu hội thoại trên bản thảo cuối — 1.13.0
 
-Áp dụng cho mọi chương hoàn chỉnh và cảnh có giao tiếp. Đây là cổng nghiệm thu bắt buộc, bổ sung các quy tắc cũ chứ không thay thế chúng. Các lỗi trọng tâm được đúc kết từ phản hồi sử dụng: hỏi cung ngoài tình huống cần hỏi cung, lời cầu xin như lời giải thích cho độc giả, lặp danh xưng, giọng đồng nhất, tổng kết cảm xúc thừa, mệnh lệnh quan trọng bị kể gián tiếp và đoạn một câu ở cuối. Không sửa hồi tố chương đã chốt. Mọi ví dụ bên dưới là hư cấu trung tính, không phải canon hay văn mẫu.
+Áp dụng cho mọi chương hoàn chỉnh và cảnh có giao tiếp. Đây là cổng nghiệm thu bắt buộc, bổ sung các quy tắc cũ chứ không thay thế chúng. Ca lỗi được rút từ phản hồi về bản thảo: hỏi cung ngoài tình huống cần hỏi cung, lời cầu xin như lời giải thích cho độc giả, lặp danh xưng, giọng đồng nhất, tổng kết cảm xúc thừa, mệnh lệnh quan trọng bị kể gián tiếp và đoạn một câu ở cuối. Không sửa hồi tố chương đã chốt. Mọi ví dụ bên dưới là hư cấu trung tính, không phải canon hay văn mẫu.
 
 ## A. Viết như người đang sống trong cảnh
 
@@ -11,7 +11,7 @@ Trước khi dựng cuộc giao tiếp quan trọng, nắm quan hệ hai chiều
 - Khi thấy lời thoại kiểu “Nó chưa biết gì cả, ngay cả nói cũng chưa biết.” trong phản hồi về một lời cầu xin, kiểm tra người nghe có cần thông tin đó không và người nói thực sự mong điều gì. Nếu sự thật hiển nhiên chỉ được nhắc để độc giả hiểu, thay cách triển khai chứ không chỉ đổi từ. Nếu nhân vật thực sự đang viện dẫn một lý do để thuyết phục, có thể giữ nội dung với lời phù hợp cảm xúc; không cấm câu nói theo từ khóa.
 - Kiểm tra từng lượt liên tiếp: câu sau phản ứng với điều gì ở câu trước hoặc tình huống? Có tính nối kết hay chỉ là câu trả lời cho đề mục tiếp theo? Nếu nhiều người đã sống cùng nhau lâu, họ có ký ức, cách nói tắt, bất đồng, thói quen và cách hiểu riêng; không để họ lần lượt trả lời như đang báo cáo. Không buộc thêm hồi tưởng, tiếng lóng hay cử chỉ cho có vẻ thân. Một cuộc chất vấn, báo cáo, thẩm vấn hư cấu hoặc hướng dẫn thực sự có thể có hỏi–đáp liên tục; đánh giá chức năng chứ không đếm số câu hỏi. Không biến mọi cảnh quyền lực thành hỏi cung.
 - Đọc lại toàn bộ lời của mỗi nhân vật trong cảnh, so với giọng đã xác lập và đối tượng đang nói chuyện. Thử hoán đổi người nói trong tưởng tượng: nếu cả cụm thoại dễ dàng thay cho người khác mà không đổi sắc thái hoặc quan hệ, xem lại giọng và mục đích. Không biến mọi nhân vật thành người có câu cửa miệng độc quyền; lời thông thường có thể giống nhau.
-- Rà nội dung giao tiếp trung tâm bị chuyển sang lời kể, kể cả các cấu trúc không có “rằng”: sai người đi làm việc, dặn cách xử lý, bảo ai phải báo lại, yêu cầu chuyển lời, cấm hoặc cho phép, hứa, từ chối. Nếu quyết định/lời dặn đang diễn ra và có hậu quả quan trọng, thể hiện lời nói cụ thể và sự tiếp nhận có ý nghĩa. Nếu chỉ tóm lược việc lặp thường nhật hoặc một mệnh lệnh đã được nghe trước đó, lời kể có thể tốt hơn; không chuyển mọi lời gián tiếp thành thoại. Không dùng lời gián tiếp để lách rà câu nghi vấn hoặc tỷ lệ đoạn kể.
+- Rà mọi lời nói nghe được trong cảnh đang diễn ra bị chuyển sang lời kể, kể cả lời phụ và các cấu trúc không có “rằng”: sai người đi làm việc, căn dặn, nhắc, nhờ, yêu cầu chuyển lời, cấm, cho phép, hứa, từ chối, đối đáp, giải thích và bàn bạc. Dựng trực tiếp từng lượt thực sự diễn ra, cả mở đầu, giữa, kết thúc, ngay trước đường kẻ. Không dùng lược kể để rút ngắn, chống lặp hoặc lách rà câu nghi vấn/tỷ lệ đoạn kể. Lời nói lịch sử ngoài cảnh, điểm nhìn thật sự không nghe được, yêu cầu lược rõ của tác giả và lược cảnh an toàn là ngoại lệ có giới hạn theo SKILL.md mục 5; không phải ngoại lệ cho trao đổi phụ hoặc thông tin quen thuộc đang nói lại trong cảnh.
 - Sau mỗi lượt lời và phản ứng, xem lời kể tiếp theo có thực sự bổ sung thông tin, điểm nhìn, ký ức hoặc hệ quả hay chỉ dịch lại cảm xúc/ý đồ vừa được thể hiện. Không thêm câu phân tích hộ độc giả hoặc cử chỉ trang trí để làm đủ đoạn. Giữ nội tâm cần thiết.
 
 ## A.1. Kiểm định tri thức chung, phát hiện giả và ranh giới tính cách — 1.14.0
@@ -38,7 +38,7 @@ Trước khi dựng cuộc giao tiếp quan trọng, nắm quan hệ hai chiều
 
 ## B–C. Quy trình nghiệm thu và lệnh thực thi
 
-Tuân thủ SKILL.md và **release-workflow.md** hiện hành (schema 5, hợp đồng plan trước viết, một lệnh inventory và một lệnh review). Quy tắc và ca hồi quy hội thoại trong tài liệu này vẫn có hiệu lực, nhưng không sử dụng schema hay lệnh của bản cũ. Soát mọi lượt thoại và giao tiếp trọng yếu trên toàn văn, không chỉ câu hỏi có dấu hỏi hoặc ứng viên regex. Không chạy lại bộ dò riêng để thay cho cổng chung, không dùng kết quả định lượng để kết luận chất lượng hội thoại, không sửa canon ngoài yêu cầu. Sau thay đổi văn bản, chạy lại trên bản cuối theo tài liệu chuẩn. Nếu không có runtime, báo trạng thái thực và phạm vi rà thực.
+Tuân thủ SKILL.md và **release-workflow.md** hiện hành (schema 5, hợp đồng plan trước viết, một lệnh inventory và một lệnh review). Quy tắc và ca hồi quy hội thoại trong tài liệu này vẫn có hiệu lực, nhưng không sử dụng schema hay lệnh của bản cũ. Soát mọi lượt thoại và mọi lời nói đang diễn ra trên toàn văn, không chỉ câu hỏi có dấu hỏi hoặc ứng viên regex. Không chạy lại bộ dò riêng để thay cho cổng chung, không dùng kết quả định lượng để kết luận chất lượng hội thoại, không sửa canon ngoài yêu cầu. Sau thay đổi văn bản, chạy lại trên bản cuối theo tài liệu chuẩn. Nếu không có runtime, báo trạng thái thực và phạm vi rà thực.
 
 ## D. Ca hồi quy hội thoại (đánh giá ngữ nghĩa bằng đọc văn bản, không dùng keyword)
 
@@ -50,7 +50,7 @@ DL03 — Xưng hô: người thợ học việc luôn nói “thưa sư phụ”
 
 DL04 — Giọng riêng: trong cuộc gặp ba đồng nghiệp, mỗi người lần lượt phát biểu theo một mẫu câu cân xứng và nói thay quan điểm tác giả. Không đạt nếu không có lý do tổ chức. Đạt khi cách đáp phù hợp những gì từng người biết và muốn, có thể giống nhau ở lời chào thông thường. Ngoại lệ: cuộc họp theo quy trình phát biểu lượt, vẫn có thể giữ.
 
-DL05 — Mệnh lệnh trọng yếu: cảnh người quản lý đổi lịch giao hàng có hậu quả cho nhân vật chính nhưng viết “ông bảo cô phải làm việc khác và báo lại đúng giờ” rồi chuyển cảnh. Cần dựng trực tiếp nội dung và phản ứng nếu là sự kiện trung tâm. Ngoại lệ: tóm tắt lần nhắc lịch thường nhật hoặc thông tin đã được nói nguyên văn trước đó.
+DL05 — Mệnh lệnh trọng yếu: cảnh người quản lý đổi lịch giao hàng có hậu quả cho nhân vật chính nhưng viết “ông bảo cô phải làm việc khác và báo lại đúng giờ” rồi chuyển cảnh. Cần dựng trực tiếp nội dung và phản ứng kể cả khi là lời dặn phụ. Chỉ được thuật lại nếu thật sự là thông tin ngoài cảnh hoặc ngoại lệ hợp lệ theo mục 5, không phải lần nhắc lại đang diễn ra.
 
 DL06 — Diễn giải thừa: người nghe đọc thư, trả lại, nói “Tôi không đi.”; người kể tiếp tục giải thích rằng cô đã từ chối đi và không muốn đi. Cần lược phần chỉ lặp. Nếu nội tâm tiết lộ một nguyên nhân chưa ai biết, giữ khi hợp điểm nhìn.
 
@@ -77,3 +77,11 @@ DL15 — Nhượng bộ hợp lý và chuyển biến có căn cứ: nhân vật
 DL16 — Tái phạm giữa/cuối và biến thể không dấu hỏi: đầu chương mọi lời trêu đúng động cơ, cuối chương một người tuyên bố chợt nhận ra quan hệ gia đình vốn đã rõ rồi kéo những người khác vào kể hồ sơ; nhân vật có giới hạn đã từ chối suốt cảnh nhưng bất ngờ thuận theo để kết thúc êm đẹp. Phải phát hiện cả hai lỗi độc lập, sửa đúng đoạn, giữ phần đạt và kiểm lại toàn chương. Cũng kiểm đoạn trần thuật cho nhân vật tự làm điều trái giới hạn mà không qua lời thoại.
 
 Khi thử các ca DL11–DL16, phân loại từng lỗi/ngoại lệ theo ngữ cảnh, nêu căn cứ, phương án sửa và bảo toàn tính cách. Dùng thêm đề mới không có các cụm từ nhận diện mẫu; không tự nhận đã chạy thử sáng tác độc lập hoặc bảo đảm tuyệt đối nếu mới đọc rubric.
+
+### DL17 — Không lược thoại trong cảnh, kể cả lời phụ (1.19.1)
+
+Không đạt: nhân vật hỏi một câu, người kia “giải thích cặn kẽ về lịch trình”, người đầu “dặn người hầu chuẩn bị xe”, rồi cảnh chuyển đi. Đạt: dựng lời giải thích và lời dặn trực tiếp; để lời đáp hoặc phản ứng tự nhiên xuất hiện nếu thực sự có. Không cần thêm lượt nói nếu người nghe chỉ làm theo.
+
+Không đạt: “Hai người trao đổi thêm vài câu rồi chia tay.” ở cuối cảnh đang diễn ra; cũng không được thay bằng lời bình, mô tả nét mặt hay một lượt thoại đại diện cho phần còn thiếu. Đạt: viết những lời còn lại, kể cả lời từ biệt nếu có; hoặc kết cảnh ở một thời điểm có ý nghĩa, không tự tuyên bố đã xảy ra cuộc trao đổi chưa được dựng.
+
+Phản ví dụ hợp lệ: “Hôm qua chị đã dặn tôi về việc ấy” do nhân vật nói; lời kể về cuộc gặp hôm trước không được dựng lại; một cuộc nói chuyện ở xa mà điểm nhìn không nghe thấy; im lặng thực sự hoặc câu đang nói bị ngắt. Không biến toàn bộ trao đổi mà tác giả yêu cầu triển khai thành hồi tưởng/chuyển thời gian để tránh thoại. Rà bằng đọc ngữ nghĩa toàn bản, không chỉ ứng viên regex.
